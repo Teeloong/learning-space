@@ -1,0 +1,7 @@
+{
+  "name": "AI Future Learning Resources Explorer",
+  "description": "An interactive web platform for undergraduate students to explore the ARL/CNI AI Scenarios 2035, focusing on creative learning resources and the future of research ecosystems.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
